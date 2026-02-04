@@ -23,3 +23,24 @@ def notion(username, venue, date ):
     print("It will be on date {} ".format(date))
 
 notion("Cynthia", "Cementer", "06.02.2026")
+
+#return = is a statement to end a function
+#     and send a result back to the caller
+
+def add (a, b):
+    z = a + b
+    return z
+def subtract (a, b):
+    z = a - b
+    return z
+def multiply(a, b):
+    z = a * b
+    return z
+def divide(a, b):
+    z = a / b
+    return z
+
+print(add(3,4))
+print(subtract(3,4))
+print(multiply(3,4))
+print(divide(3,4))
